@@ -1,4 +1,5 @@
 # Mood Coffee – Project Wiki
+This page is updated continuously. To view the historical plan, please refer to GitHub's page history
 ##  1. Project Plan & Timeline
 
 | Date           | Task                                            | Responsible |
