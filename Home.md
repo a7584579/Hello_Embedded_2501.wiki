@@ -1,8 +1,32 @@
 # Mood Coffee – Project Wiki
-Welcome!
+##  1. Project Plan & Timeline
 
-## Notice
-#### Things need to be done before starting Pull requests
-- Makesure you have megred from main before you start your Pull requests, which means the whole project on your computer is already up to date and your working envirnoment is just like others'(Everyone can share same progress on time).
-- Makesure your project can successfully complie without any warning & error. This can make the enviroment on main branch is suitable for everyone to pull and do own development.
-- Add comments on your codes(at least on public interface of your class) 
+| Date           | Task                                            | Responsible |
+|----------------|-------------------------------------------------|-------------|
+| 2024 January   | Initial project idea discussion & pitch prep    | All         |
+| 2024 January   | Set up GitHub repo and initial file structure   | All         |
+
+---
+
+##  2. Team Roles & Responsibilities
+
+| Name   | Role                         | Responsibility                                             |
+|--------|------------------------------|------------------------------------------------------------|
+| | Project coordinator / GitHub manager | Project planning, Git issues and release management         |
+| | Hardware integration engineer | Raspberry Pi control, pump activation, GPIO safety         |
+| | Emotion recognition developer | Facial expression detection, classification model, data flow |
+| | UI designer & media lead     | Qt interface, social media promotion, poster & video editing |
+| | Testing & PR coordinator      | System integration, unit testing, promotion, social media posts |
+> Each member is also contributing to documentation and testing.
+
+---
+
+##  3. System Modules Overview
+
+- `EmotionDetector` – Recognizes the user's mood from facial input
+- `GUIManager` – Displays current status and user interface (Qt)
+- `PumpController` – Controls pump logic and output actions
+- `MainController` – Coordinates logic and data flow between modules
+- `DataLogger` – Records test results and system states
+
+
