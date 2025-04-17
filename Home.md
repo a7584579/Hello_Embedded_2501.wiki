@@ -1,4 +1,4 @@
-Mood Coffee – Project Wiki
+# Mood Coffee – Project Wiki
 Welcome!
 
 ## Notice
