@@ -1,4 +1,5 @@
-Welcome to the Hello_Embedded_2501 wiki!
+Mood Coffee – Project Wiki
+Welcome!
 
 ## Notice
 #### Things need to be done before starting Pull requests
