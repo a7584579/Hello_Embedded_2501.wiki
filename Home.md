@@ -4,8 +4,8 @@ This page is updated continuously. To view the historical plan, please refer to 
 
 | Date           | Task                                            | Responsible |
 |----------------|-------------------------------------------------|-------------|
-| 2024 January   | Initial project idea discussion & pitch prep    | All         |
-| 2024 January   | Set up GitHub repo and initial file structure   | All         |
+| 2025 January   | Initial project idea discussion & pitch prep    | All         |
+| 2025 January   | Set up GitHub repo and initial file structure   | All         |
 
 ---
 
