@@ -6,7 +6,7 @@ This page is updated continuously. To view the historical plan, please refer to 
 |----------------|-------------------------------------------------|-------------|
 | January 2025 | Understand the project, build the team, discuss the initial project concept and write a proposal | Collaboration with all staff (CX organization discussion, TQ record) |
 | January 2025 | Create a GitHub repository, configure the initial file structure, and set up a Linux & C++ development environment | All |
-| February 2025 | Determine project functional modules, purchase sensors, assign tasks, update requirement documents, create social media accounts, Pitching Day | ZJT sensor purchase tracking, participate in presentation preparation |
+| February 2025 | Determine project functional modules, purchase sensors, assign tasks, update requirement documents, create social media accounts, Pitching Day | ZJT, TQ sensor purchase tracking, all participate in presentation preparation |
 | March 2025 | According to the task allocation table, each module will be developed and tested in parallel, social media promotion and feedback collection will be carried out, etc. | All |
 | April 2025 | Code integration and system debugging, hardware testing and optimization, preparation of final demonstration materials | CX code integration, FJQ and TQ testing |
 
