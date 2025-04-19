@@ -13,12 +13,11 @@ This page is updated continuously. To view the historical plan, please refer to 
 
 | Name   | Role                         | Responsibility                                             |
 |--------|------------------------------|------------------------------------------------------------|
-|CX|Project Coordinator, Emotion Recognition| Project Planning, Git Management, Facial Expression Detection Code |
-|TQ |UI design, testing, media supervisor| Qt interface design, system integration, unit testing, social media promotion |
-|FJQ | Hardware Integration| Coffee Machine|Raspberry Pi Control, Pump Activation, GPIO Security|
-|ZJT | Blood oxygen module| |
-|WYY | Daemon| |
-
+CX | Project Coordination and Emotion Recognition Manager | Overall project planning and progress management, Git version control, emotion recognition module development
+TQ | UI Design and System Integration Manager | Qt interface design, user interaction process design, system integration and unit testing, social media promotion
+FJQ | Head of Hardware Control and Integration | Coffee machine hardware integration, Raspberry Pi control, pump control logic development, GPIO security management
+ZJT | Person in charge of physiological signal acquisition module | Blood oxygen sensor integration, signal reading and preprocessing (it is recommended to supplement this part of the task content)
+WYY | Backend Services and System Stability Manager | Daemon design and development, system stability testing and optimization
 ---
 
 ##  3. System Modules Overview
