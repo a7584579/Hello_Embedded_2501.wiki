@@ -13,12 +13,11 @@ This page is updated continuously. To view the historical plan, please refer to 
 
 | Name   | Role                         | Responsibility                                             |
 |--------|------------------------------|------------------------------------------------------------|
-| | Project coordinator / GitHub manager | Project planning, Git issues and release management         |
-| | Hardware integration engineer | Raspberry Pi control, pump activation, GPIO safety         |
-| | Emotion recognition developer | Facial expression detection, classification model, data flow |
-| | UI designer & media lead     | Qt interface, social media promotion, poster & video editing |
-| | Testing & PR coordinator      | System integration, unit testing, promotion, social media posts |
-> Each member is also contributing to documentation and testing.
+|CX|Project Coordinator, Emotion Recognition| Project Planning, Git Management, Facial Expression Detection Code |
+|TQ |UI design, testing, media supervisor| Qt interface design, system integration, unit testing, social media promotion |
+|FJQ | Hardware Integration| Coffee Machine|Raspberry Pi Control, Pump Activation, GPIO Security|
+|ZJT | Blood oxygen module| |
+|WYY | Daemon| |
 
 ---
 
