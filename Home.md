@@ -31,4 +31,7 @@ WYY | Backend Services and System Stability Manager | Daemon design and developm
 - `MainController` – Coordinates logic and data flow between modules
 - `DataLogger` – Records test results and system states
 
-
+##  4. Social Media
+Instagram: https://www.instagram.com/moodcafe_realtime?igsh=MW1mZmY5bWo1OWtocQ%3D%3D&utm_source=qr	
+TikTok: https://www.tiktok.com/@mood_coffee_realtime?_t=ZN-8vZu8KfJSHG&_r=1	
+YouTube: https://youtu.be/QFT3A7u-bKY?si=9AdZxWDZZp56725b	
