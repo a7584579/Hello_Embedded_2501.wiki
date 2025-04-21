@@ -19,7 +19,7 @@ This page is updated continuously. To view the historical plan, please refer to 
 CX | Project Coordination and Emotion Recognition Manager | Overall project planning and progress management, Git version control, emotion recognition module development
 TQ | UI Design and System Integration Manager | Qt interface design, user interaction process design, system integration and unit testing, social media promotion
 FJQ | Head of Hardware Control and Integration | Coffee machine hardware integration, Raspberry Pi control, pump control logic development, GPIO security management
-ZJT | Person in charge of physiological signal acquisition module | Blood oxygen sensor integration, signal reading and preprocessing (it is recommended to supplement this part of the task content)
+ZJT | Person in charge of physiological signal acquisition module | Blood oxygen sensor integration, signal reading and preprocessing, function and needs documentation supplementation.
 WYY | Backend Services and System Stability Manager | Daemon design and development, system stability testing and optimization
 ---
 
